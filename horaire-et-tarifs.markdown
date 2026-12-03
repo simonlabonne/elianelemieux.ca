@@ -3,7 +3,7 @@ title: Horaire et tarifs
 date: 2021-04-26 16:28:00 -04:00
 premiere_image: "/uploads/sage-4516894_1920.jpg"
 contact: |-
-  <table class="table table-striped" style="width:100%">
+  <table class="table table-striped" style="width:100%;font-size: 14px;font-family: sans-serif;"">
   <tbody><tr>
   <td>Lundi</td>
   <td>14 h à 19 h 30</td>
@@ -30,7 +30,7 @@ deuxieme_image: "/uploads/DSC_0265%203.jpeg"
 masso: |-
   <h3>Massothérapie</h3>
 
-  <table class="table table-striped">
+  <table class="table table-striped" style="font-size: 14px;font-family: sans-serif;">
   <tbody><tr>
   <td>1<sup>re</sup> rencontre, ouverture de dossier</td>
   <td class="has-text-right">135&nbsp;$</td>
@@ -58,7 +58,7 @@ troisieme_image: "/uploads/yarrow-3468857_1920.jpg"
 herbo: |-
   <h3>Herboristerie</h3>
 
-  <table class="table table-striped">
+  <table class="table table-striped" style="font-size: 14px;font-family: sans-serif;">
   <tbody><tr>
   <td>1<sup>re</sup> rencontre, ouverture de dossier</td>
   <td class="has-text-right">195&nbsp;$</td>
