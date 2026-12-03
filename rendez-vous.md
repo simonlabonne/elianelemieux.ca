@@ -1,11 +1,11 @@
 ---
 title: Prendre rendez-vous
 image: "/uploads/mint-3668345_1920.jpg"
-contact: "<a class=\"btn btn-primary btn-lg\" href=\"https://www.gorendezvous.com/elianelemieux?companyId=141705\"
-  target=\"_blank\">Par GOrendezvous</a> \n\nPar téléphone : <a href=\"tel:514-299-3617\">514
-  299-3617</a><br>\n\nPar courriel : <a href=\"mailto:info@elianelemieux.ca\">info@elianelemieux.ca</a><br>\n\n
-  Je pratique à Ahuntsic-Cartierville sur la rue de Lille dans mon bureau annexé à
-  mon domicile. \nL'adresse exacte vous sera communiquée lors de la prise de rdv.<br>"
+contact: "<a class=\"btn btn-primary btn-md\" href=\"https://www.gorendezvous.com/elianelemieux?companyId=141705\"
+  target=\"_blank\">Par GOrendezvous</a> \n\nPar courriel : <a href=\"mailto:info@elianelemieux.ca\">info@elianelemieux.ca</a><br>\n\nPar
+  téléphone : <a href=\"tel:514-299-3617\">514 299-3617</a><br>\n\n Je pratique à
+  Ahuntsic-Cartierville sur la rue de Lille dans mon bureau annexé à mon domicile.
+  \nL'adresse exacte vous sera communiquée lors de la prise de rdv.<br>"
 politique: |-
   ## Politique d’annulation
 
