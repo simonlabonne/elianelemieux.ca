@@ -19,7 +19,7 @@ politique: |-
 
   À moins de 12h d'avis : 80% du montant de la séance prévue à l'horaire.
 
-  Absence sans préavis : 100% du montant de la séance prévue à l'horaire.
+  Absence au rendez-vous sans préavis : 100% du montant de la séance prévue à l'horaire.
 
   Dans une situation où il vous est impossible de vous présenter pour une raison inattendue, vous pouvez offrir votre place à un proche (famille ou ami.e.s) afin d’éviter les frais.
 
