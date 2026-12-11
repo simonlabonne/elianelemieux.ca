@@ -67,17 +67,17 @@ h1, h2, h3 {
 
 h1 {
     text-align: center;
-    font-size: 2rem;
+    font-size: 1.75rem;
     color: $vertf;
 }
 
 h2 {
     text-align: center;
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     color: $vert;
 }
 
-h4 {
+h3, h4 {
     font-size: 1.25rem;
     color: $vert;
 }
@@ -109,8 +109,12 @@ img {
 
 .card-header {
     button {
-        font-size: 1.5rem; 
+        font-size: 1.25rem; 
     }
+}
+
+.card-body {
+    padding: 1.5rem 2rem;
 }
 
 .btn-primary {
