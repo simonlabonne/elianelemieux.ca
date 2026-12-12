@@ -26,7 +26,7 @@ contact: |-
   </tr>
   </tbody></table>
   <p class="text-secondary"><small><em>Je ne prends malheureusement plus de nouvelles personnes pour les rendez-vous en soirée.</em></small></p>
-deuxieme_image: "/uploads/DSC_0265%203.jpeg"
+deuxieme_image: "/uploads/DSC_0265_600x420.jpg"
 masso: |-
   <h3>Massothérapie</h3>
 
