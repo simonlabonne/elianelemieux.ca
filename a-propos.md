@@ -9,13 +9,9 @@ intro: "Thérapeute depuis 2001, j’accompagne et conseille une clientèle vari
   santé et au mieux-être.\n\nJe pratique à mon bureau privé, dans une ambiance professionnelle,
   calme et chaleureuse."
 image: "/uploads/IMG_9047_600x756.jpg"
-formations: |-
-  <div class="row align-items-center justify-content-md-center">
-  <div class="col-sm-6">
+formations_text: |-
   <h2 style="text-align:center;">Parcours</h2>
-
   <h3 style="text-align:center;">Plus de 6000 heures de formations en médecines alternatives</h3>
-
   <ul>
   <li>Diplôme en masso-kinésithérapie</li>
   <li>Diplôme en herboristerie-naturopathie</li>
@@ -48,8 +44,6 @@ formations: |-
   </div>
   </li>
   </ul>
-  </div>
-  </div>
 layout: a-propos
 ---
 
