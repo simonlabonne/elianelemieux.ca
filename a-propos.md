@@ -12,16 +12,10 @@ image: "/uploads/IMG_9047_600x756.jpg"
 formations_text: |-
   <h2 style="text-align:center;">Parcours</h2>
   <h3 style="text-align:center;">Plus de 6000 heures de formations en médecines alternatives</h3>
-  <ul>
-  <li>Diplôme en masso-kinésithérapie</li>
-  <li>Diplôme en herboristerie-naturopathie</li>
-  <li>Diplôme en acupuncture (DEC technique) - Cégep de Rosemont</li>
-  <li>
 
-  Formation continue en massothérapie :
-  <br><br>
-  <div class="row align-items-center justify-content-md-center">
-  <div class="col-sm">
+  **Diplôme en masso-kinésithérapie et formations continues** (1500 h)
+  <div class="mx-auto" style="max-width:700px;">
+  <p>Formations continues :</p>
   <ul>
   <li>Massages pour femmes enceintes</li>
   <li>Réflexologie des pieds</li>
@@ -29,10 +23,6 @@ formations_text: |-
   <li>Initiation au Trager</li>
   <li>Fasciathérapie</li>
   <li>Lomi-atsu</li>
-  </ul>
-  </div>
-  <div class="col-sm">
-  <ul>
   <li>Massage viscéral</li>
   <li>Tissus profonds</li>
   <li>Drainage lymphatique Vodder</li>
@@ -41,9 +31,10 @@ formations_text: |-
   <li>RCR (réanimation cardio-respiratoire)</li>
   </ul>
   </div>
-  </div>
-  </li>
-  </ul>
+
+  **Diplôme en herboristerie-naturopathie et formations continues** (2500 h)
+
+  **Diplôme en acupuncture (DEC technique) - Cégep de Rosemont**
 layout: a-propos
 ---
 
