@@ -50,10 +50,6 @@ formations: |-
   </ul>
   </div>
   </div>
-collaborations: |-
-  ## Collaborations et référencement
-
-  Dans certains cas, un suivi avec différents professionnel.le.s peut favoriser l’atteinte de résultats. Je n’hésite pas à référer et à collaborer au besoin (ostéopathes, physiothérapeutes, chiropraticien.ne.s, acupuncteur.trice.s, podiatres, psychologues, dentistes, etc.).
 layout: a-propos
 ---
 
