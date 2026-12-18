@@ -16,20 +16,28 @@ formations_text: |-
   **Diplôme en masso-kinésithérapie et formations continues** (1500 h)
   <div class="mx-auto" style="max-width:700px;">
   <p>Formations continues :</p>
+  <div class="row">
+  <div class="col-sm-6">
   <ul>
   <li>Massages pour femmes enceintes</li>
   <li>Réflexologie des pieds</li>
-  <li> Massage pour bébés et enfants</li>
+  <li>Massage pour bébés et enfants</li>
   <li>Initiation au Trager</li>
   <li>Fasciathérapie</li>
   <li>Lomi-atsu</li>
+  </ul>
+  </div>
+  <div class="col-sm-6">
+  <ul>
   <li>Massage viscéral</li>
   <li>Tissus profonds</li>
   <li>Drainage lymphatique Vodder</li>
-  <li> Ventouses thérapeutiques</li>
+  <li>Ventouses thérapeutiques</li>
   <li>GuaSha</li>
   <li>RCR (réanimation cardio-respiratoire)</li>
   </ul>
+  </div>
+  </div>
   </div>
 
   **Diplôme en herboristerie-naturopathie et formations continues** (2500 h)
